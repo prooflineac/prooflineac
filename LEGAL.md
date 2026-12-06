@@ -5,9 +5,16 @@
 Proofline is a paid product sold by ESMP.fun. Using it is covered by:
 
 * [Terms of Service](https://esmp.fun/plugins/terms.php)
-* [Privacy Policy](https://esmp.fun/plugins/privacy.php)
+* [End User Licence Agreement](https://esmp.fun/plugins/eula.php)
+* [Refund Policy](https://esmp.fun/plugins/refunds.php)
 
-If anything on this page disagrees with those two documents, they win.
+How we handle personal data:
+
+* [Privacy Policy](https://esmp.fun/plugins/privacy.php)
+* [Data Processing Agreement](https://esmp.fun/plugins/dpa.php)
+* [Data request form](https://esmp.fun/plugins/data-request.php)
+
+If anything on this page disagrees with those documents, they win.
 
 ## This repository
 
@@ -33,4 +40,9 @@ Proofline helps you find cheaters, but no anticheat is perfect. Alerts and flags
 
 ## Contact
 
-[Discord](https://discord.gg/Dgh2DTKHCS) for questions, or the [Security tab](https://github.com/prooflineac/prooflineac/security) for private reports.
+## Contact
+
+* Questions: [Discord](https://discord.gg/Dgh2DTKHCS)
+* Security problems: [security@prooflineac.fun](mailto:security@prooflineac.fun)
+
+or the [Security tab](https://github.com/prooflineac/prooflineac/security) for private reports.
