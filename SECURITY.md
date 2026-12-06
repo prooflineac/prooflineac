@@ -4,8 +4,9 @@
 
 Please do not open a public issue for a security problem.
 
-1. Open the [Security tab](https://github.com/prooflineac/prooflineac/security) and choose **Report a vulnerability**. Only we can see what you send.
-2. Or message us on [Discord](https://discord.gg/Dgh2DTKHCS) and ask for a private channel. Do not post details in a public channel.
+1. Email [security@prooflineac.fun](mailto:security@prooflineac.fun).
+2. Or open the [Security tab](https://github.com/prooflineac/prooflineac/security) and choose **Report a vulnerability**. Only we can see what you send.
+3. Or message us on [Discord](https://discord.gg/Dgh2DTKHCS) and ask for a private channel. Do not post details in a public channel.
 
 ## What to include
 
