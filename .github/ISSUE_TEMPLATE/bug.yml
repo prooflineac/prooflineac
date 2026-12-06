@@ -1,0 +1,26 @@
+name: Bug
+description: Something broke or behaved oddly
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what you expected
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Error from the console or log
+      render: text
+  - type: input
+    id: versions
+    attributes:
+      label: Server software and version
+      description: For example "Paper 26.3 build 258".
+    validations:
+      required: true
+  - type: input
+    id: proofline
+    attributes:
+      label: Proofline version
