@@ -1,0 +1,26 @@
+name: Missed cheat
+description: Someone cheated and Proofline did not flag it
+labels: ["missed cheat"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What the cheater did
+      description: For example "hit players through walls" or "flew for a few seconds".
+    validations:
+      required: true
+  - type: input
+    id: client
+    attributes:
+      label: Cheat client, if you know it
+  - type: input
+    id: versions
+    attributes:
+      label: Server and client version
+    validations:
+      required: true
+  - type: textarea
+    id: proof
+    attributes:
+      label: Proof
+      description: A video link or the saved Proofline recording name. Staff reports and Discord messages help too.
